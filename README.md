@@ -9,7 +9,6 @@
 <div align="center">
   <h1>Hi there👋, I'm <b>Kanishkumar</b></h1>
   <p>
-    An <b>Entry level Software Engineer </b> with a passion for software development.  
     I enjoy building scalable applications and exploring new technologies.
   </p>
 </div>
@@ -27,7 +26,6 @@
 ## About Me  
 🎯 Passionate about building scalable applications and exploring AI & Machine Learning.  
 💻 Familiar with full-stack web development and eager to grow in software engineering.  
-📚 Eager to learn and collaborate on exciting projects!  
 
 <br>
 
