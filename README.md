@@ -24,7 +24,7 @@
 </table><br>
 
 ## About Me  
-🎯 Passionate about building scalable applications and exploring AI & Machine Learning.  
+🎯 Passionate about building scalable applications and exploring AI applications.  
 💻 Familiar with full-stack web development and eager to grow in software engineering.  
 
 <br>
